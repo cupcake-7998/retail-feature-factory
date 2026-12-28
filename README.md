@@ -2,6 +2,10 @@
 
 Create derived retail predictors and evaluate a Random Forest regression baseline.
 
+## Live Streamlit app
+
+[Open Retail Feature Factory](https://retail-feature-factory-8ykjhlldsapwkkkzldrpyr.streamlit.app/)
+
 ## Overview
 
 Derived features can represent useful relationships in the data. A train/test split and a preprocessing pipeline provide a baseline for evaluating the order-value prediction task.
